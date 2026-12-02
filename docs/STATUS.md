@@ -8,7 +8,7 @@ _Updated: 2026-12-02_
 - Phase 2 contract written: `contract/receipts.py` with the pinned header, JSON-string storage, `submit_claim`, `resolve` (`gl.vm.run_nondet_unsafe` with an independent validator that compares only the verdict), and the four views.
 - Deadline rule (resolvable only after `YYYY-MM-DD 23:59:59 UTC`) is enforced on chain with `datetime.now(timezone.utc)` and documented in the contract and `README.md`.
 - Contract passes `py_compile` on 3.12.10.
-- Phase 4 site scaffolded: `site/` (Vite 8.4.1 + genlayer-js 2.2.0) builds with `npm run build`; feed, claim detail + resolve, profile, and submit form; read-only views work without a wallet. `site/src/config.js` still has the zero placeholder address until deploy.
+- Phase 4 site scaffolded: `site/` (Vite 8.4.1 + genlayer-js 2.2.0) builds with `npm run build`; feed, claim detail + resolve, profile, and submit form; read-only views work without a wallet. `site/src/config.js` points to the Studionet deployment `0xf196B00a2B62a117C16599e81832e7eFDa24c99d`, deployed from `0x8d3563758C62EAb45cf084D48F5249b0A685Bbf3`.
 
 ## Failing
 
